@@ -1,0 +1,95 @@
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+  }
+
+  body {
+    background: #f0f4f8;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding-top: 60px;
+    min-height: 100vh;
+  }
+
+  .mainContainer {
+    background: #ffffff;
+    padding: 20px 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px;
+  }
+
+  .addList {
+    display: flex;
+    margin-top: 20px;
+  }
+
+  .addList input.add {
+    flex: 1;
+    padding: 10px;
+    border: 2px solid #ddd;
+    border-radius: 5px 0 0 5px;
+    outline: none;
+  }
+
+  .addList button.clk {
+    padding: 10px 20px;
+    border: none;
+    background: #28a745;
+    color: white;
+    font-weight: bold;
+    border-radius: 0 5px 5px 0;
+    cursor: pointer;
+    transition: background 0.3s;
+  }
+
+  .addList button.clk:hover {
+    background: #218838;
+  }
+
+  .listContainer {
+    margin-top: 20px;
+  }
+
+  .listDisplay {
+    list-style: none;
+  }
+
+  .listDisplay li {
+    padding: 10px;
+    margin-bottom: 10px;
+    background: #f9f9f9;
+    border-left: 5px solid #007bff;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-radius: 5px;
+  }
+
+  .listDisplay li input[type="checkbox"] {
+    margin-right: 10px;
+  }
+
+  .completed {
+    text-decoration: line-through;
+    color: gray;
+  }
+
+  .deleteBtn {
+    background: #dc3545;
+    border: none;
+    color: white;
+    padding: 4px 8px;
+    font-size: 14px;
+    border-radius: 4px;
+    cursor: pointer;
+  }
+
+  .deleteBtn:hover {
+    background: #c82333;
+  }
